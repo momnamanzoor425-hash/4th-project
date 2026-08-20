@@ -1,8 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
 
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
 
@@ -10,116 +12,161 @@
 
   <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
   <style>
-    .attribution { font-size: 0.6875rem; text-align: center; }
-    .attribution a { color: hsl(228, 45%, 44%); }
+    .attribution {
+      font-size: 0.6875rem;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+
+    body {
+      background-color: hsl(0, 0%, 100%);
+    }
+
+    .nav {
+      display: flex;
+    }
   </style>
 </head>
+
 <body>
+  <div class="container">
+    <header>
+      <nav>
+        <div class="logo">
+          <img src="assets/images/illustration-sun.svg" alt="width=2" height="25">
+          <div class="title">
+            <h1 class="orange">Maison</h1>
+            <h1>Soleil</h1>
+          </div>
+        </div>
+        <button class="btn-outline">
+          <img src="assets/images/icon-menu.svg" alt="width=2" height="25">
+        </button>
+      </nav>
+    </header>
+    <div class="booking">
+      <div>
+        <p>Booking · Confirmed</p>
+        <br>
+        <h1>Bienvenue, Lucia.</h1>
+      </div>
+      <div>
+        <button class="button">
+          Print receipt
+        </button>
+        <button class="button">
+          Add to calendar
+        </button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="welcome-card">
+        <h5>Welcome</h5>
+        <span class="note"> <i>A note from your host,</i></span>
+        <h1> <i>Margaux.</i></h1>
+        <p>
+          We're so glad you're coming. The shutters <br> will be open, the lemonade cold, and the <br> cat - Poivre -
+          pretending not to
+          notice you.
+        </p>
+        <h5>Room</h5>
+        <h2>La Garrigue</h2>
+      </div>
+      <div class="receipt-card">
+        <div class="receipt">
+          Receipt <br>
+          № MS-2026
+          <div class="location">
+            <h2> Your stay</h2>
+            0421-AH
+          </div>
+        </div>
+        <div class="check-time">
+          <div class="Check-in">
+            Check in
+           <h1>25 Apr</h1> 
+            Saturday · 15:00
+          </div>
+          <div class="check-out">
+            Check out
+           <h1>29 Apr</h1> 
+            Wednesday · 11:00
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="bill">
+      <div class="Room-bil"> Room · La Garrigue · 4 nights
+        € 620.00</div>
+      <div class="Breakfast-bill"> Breakfast · 2 guests
+        € 96.00</div>
+      <div class="tax">Tourist tax</div>
+      € 14.40
+    </div>
+    <div class="paid-bill">
+      Total paid
+      € 730.40
 
-  <!-- Sidebar starts -->
+      Paid · Wise · GBP <img src="assets/images/icon-barcode.svg" alt="">
+    </div>
+  </div>
+  <div class="blog">
 
-  Maison Soleil
+    <div>
+      <div class="Arrival">
+        <img src="assets/images/icon-key.svg" alt="">
+        Arrival 01
+      </div>
 
-  <!-- Guest navigation -->
-  Your stay
-  1
-  The house
-  Around town
-  Breakfast
-  Messages
+      <h1>Check-in from 15:00 </h1>
+      <h5>Sat, 25 April</h5>
+      <p class="details">
+        Ring the brass bell by the blue door. If we're at the market, the key is in the terracotta pot by the olive
+        tree.
+      </p>
+    </div>
+    <div class="info">
+      <div class="wifi">
+        <img src="assets/images/icon-wifi.svg" alt="">
+        <h2>Wifi 02</h2>
+      </div>
+      <h1> Le Soleil · Guest</h1>
+      Password below
+      <div class="network">
+        Network
+        Le Soleil · Guest
+      </div>
+      <div class="Password">
+        Password
+        soleil-2026
+        Copy
+      </div>
+    </div>
+    <div>
 
-  <!-- Local weather -->
-  Today in Cassis
-  27°
-  Sunny · light breeze
+      <div class="Breakfast">
+        <h2>Breakfast 03</h2>
+      </div>
+      <h1>Served 8 - 10:30</h1>
+      On the terrace
+      <p class="detail">
+        Fresh figs, Marseille honey, pain au levain, and <br> espresso. Gluten-free option? Leave a note the <br> night
+        before.
+      </p>
+    </div>
+  </div>
 
-  Est. 1987
-  Maison Soleil · 12 Rue des Oliviers · Cassis
-  © 2026 Maison Soleil
 
-  <!-- Sidebar ends -->
-
-  <!-- Main content starts -->
-
-  Booking · Confirmed
-  Bienvenue, Lucia.
-
-  Print receipt
-  Add to calendar
-
-  <!-- Booking cards start -->
-
-  <!-- Receipt card -->
-  Receipt
-  № MS-2026
-  0421-AH
-
-  Your stay
-
-  Check in
-  25 Apr
-  Saturday · 15:00
-
-  Check out
-  29 Apr
-  Wednesday · 11:00
-
-  Room · La Garrigue · 4 nights
-  € 620.00
-  Breakfast · 2 guests
-  € 96.00
-  Tourist tax
-  € 14.40
-
-  Total paid
-  € 730.40
-
-  Paid · Wise · GBP
-  <!-- Barcode image -->
-
-  <!-- Note from host card -->
-  Welcome
-  A note from your host, Margaux.
-  We're so glad you're coming. The shutters will be open, the lemonade cold, and the cat - Poivre - pretending not to notice you.
-  Room
-  La Garrigue
-
-  <!-- Booking cards end -->
-
-  <!-- Guest info row starts -->
-
-  <!-- Arrival -->
-  Arrival
-  01
-  Check-in from 15:00
-  Sat, 25 April
-  Ring the brass bell by the blue door. If we're at the market, the key is in the terracotta pot by the olive tree.
-
-  <!-- Wifi -->
-  Wifi
-  02
-  Le Soleil · Guest
-  Password below
-  Network
-  Le Soleil · Guest
-  Password
-  soleil-2026
-  Copy
-
-  <!-- Breakfast -->
-  Breakfast
-  03
-  Served 8 - 10:30
-  On the terrace
-  Fresh figs, Marseille honey, pain au levain, and espresso. Gluten-free option? Leave a note the night before.
-
-  <!-- Guest info row ends -->
-
-  <!-- Main content ends -->
 
   <footer class="attribution">
     Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
     Coded by <a href="#">Your Name Here</a>.
   </footer>
+  </div>
+  </div>
 </body>
+
 </html>
