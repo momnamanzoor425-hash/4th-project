@@ -27,7 +27,7 @@ The designs were created to the following widths:
 
 - Sun 500: hsl(42, 83%, 58%)
 - Sun 300: hsl(44, 84%, 75%)
-- Sun 200: hsl(45, 100%, 74%)
+- Sun 200: hsl(44, 84%, 75%)
 - Sun 50: hsl(41, 100%, 93%)
 
 ### Terracotta
@@ -55,7 +55,7 @@ The designs were created to the following widths:
 
 - Family: [Fraunces](https://fonts.google.com/specimen/Fraunces)
   - Weights: 400 (regular and italic)
-- Family: [DM Sans](https://fonts.google.com/specimen/DM+Sans)
+- Family: [DM Sans](https://fonts.google.com/specimen/DM+Sans)(https://fonts.google.com/specimen/DM+Sans)
   - Weights: 400, 500, 600
 - Family: [DM Mono](https://fonts.google.com/specimen/DM+Mono)
   - Weights: 400, 500
